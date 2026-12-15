@@ -32,10 +32,12 @@ ed esporta report PNG/PDF e storico CSV. Supporta anche GPU AMD
 
 ## Requisiti
 
+- Windows 10 1809+ oppure Windows 11 (requisito di Qt6)
 - Python 3.12+
 - GPU NVIDIA con driver e NVML funzionanti
 - ImageMagick installato nel sistema (richiesto da Wand per l'export)
 - PyTorch (opzionale, solo per il fallback di stima dei core)
+- VC++ Redistributable (richiesto da alcuni pacchetti Python)
 
 ## Installazione
 

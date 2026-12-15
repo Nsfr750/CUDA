@@ -1,7 +1,7 @@
 # Per Compilare
 
 ```bash
-py -3.12 COMPILER/comp.py
+py -3.14 COMPILER/comp.py
 ```
 
 # Pulizia Cache
@@ -14,4 +14,22 @@ rmdir /s /q *.spec
 rmdir /s /q *.egg-info
 py -3.12 COMPILER/clean_pycache.py
 ```
+
+# Diagnostica crash su altre macchine
+
+L'eseguibile è GUI (nessuna console). Se "muore all'apertura" su un'altra
+macchina:
+
+```cmd
+CUDA-Monitor.exe
+```
+
+lanciato da `cmd` mostra il traceback (console-mode=attach). In ogni caso
+il crash viene scritto in:
+
+```text
+%LOCALAPPDATA%\Tuxxle\CUDA Core Monitor\logs\crash.log
+```
+
+Requisito minimo lato Qt6: Windows 10 1809 o successivo.
 

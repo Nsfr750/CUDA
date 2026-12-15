@@ -5,6 +5,19 @@ Tutte le modifiche rilevanti a questo progetto sono documentate in questo file.
 Il formato è basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/)
 e il progetto aderisce al [Semantic Versioning 2.0.0](https://semver.org/lang/it/).
 
+## [1.5.1] - 2026-12-15
+
+### Corretto
+
+- Diagnostica dei crash all'avvio: `main.py` installa subito
+  `faulthandler` e `sys.excepthook` che scrivono il traceback in
+  `crash.log` (l'eseguibile non ha console e moriva in silenzio)
+- Log spostati nella cartella dati utente
+  (`%LOCALAPPDATA%\Tuxxle\CUDA Core Monitor\logs` su Windows):
+  la build non deve scrivere accanto all'eseguibile
+- Build Nuitka con `--windows-console-mode=attach`: il traceback è
+  visibile avviando l'exe da cmd
+
 ## [1.5.0] - 2026-11-22
 
 ### Aggiunto

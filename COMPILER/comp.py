@@ -42,7 +42,8 @@ args = [
     sys.executable, "-m", "nuitka",
     "--standalone",
     "--enable-plugin=pyside6",          # Qt DLL e plugin PySide6
-    "--windows-console-mode=disable",   # app GUI senza console
+    "--windows-console-mode=attach",    # GUI: niente console, ma gli
+                                        # errori si vedono se avviato da cmd
     "--assume-yes-for-downloads",       # toolchain (MinGW) automatico
     "--remove-output",                  # pulisce build precedenti
     "--nofollow-import-to=torch",       # fallback opzionale: escluso
